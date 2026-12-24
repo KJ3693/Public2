@@ -1,5 +1,11 @@
 # Rego in JavaScript — desk entry
 
+[![make.fun bounty](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/KJ3693/Public2/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/KJ3693/Public2/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
+
+Entry for the make.fun bounty: https://make.fun/bounty/desk-spec-rego-20261218
+
 This entry is for the make.fun **“Rego in JavaScript desk round”** campaign:
 
 - **Bounty:** $250
